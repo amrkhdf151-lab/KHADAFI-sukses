@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KHADAFI-sukses</title>
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--text:#14213d;--muted:#5b6785;--pri:#2563eb;--acc:#f59e0b;--line:#e2e8f3;--hero1:#2563eb;--hero2:#7c3aed;--hdr:rgba(246,248,252,.92);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#141b30;--text:#eef2ff;--muted:#a3aed0;--pri:#60a5fa;--acc:#fbbf24;--line:#25304f;--hero1:#1d4ed8;--hero2:#6d28d9;--hdr:rgba(11,16,32,.92)}}
+:root[data-theme="dark"]{--bg:#0b1020;--card:#141b30;--text:#eef2ff;--muted:#a3aed0;--pri:#60a5fa;--acc:#fbbf24;--line:#25304f;--hero1:#1d4ed8;--hero2:#6d28d9;--hdr:rgba(11,16,32,.92)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hdr);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none}.logo span{color:var(--pri)}
+#tg{background:none;border:1px solid var(--line);color:var(--text);font-size:1.3rem;border-radius:10px;padding:4px 11px;cursor:pointer}
+nav{display:none;flex-direction:column;padding:6px 18px 14px;max-width:1050px;margin:auto}
+nav.open{display:flex}
+nav a{color:var(--text);text-decoration:none;padding:10px 4px;border-bottom:1px solid var(--line);font-weight:600}
+nav a:hover{color:var(--pri)}
+section{max-width:1050px;margin:auto;padding:54px 18px 6px}
+h2{font-size:1.6rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:0 0 28px 28px;max-width:none;padding:56px 22px 60px;text-align:center}
+.hero .in{max-width:640px;margin:auto}
+.hero h1{font-size:2rem;line-height:1.2;margin:10px 0}.hero p{opacity:.95;font-size:1.05rem}
+.badge{display:inline-block;background:rgba(255,255,255,.18);padding:5px 14px;border-radius:99px;font-size:.85rem;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn.p{background:#fff;color:#1e3a8a}.btn.s{border-color:#fff;color:#fff}
+.btn.ig{background:linear-gradient(45deg,#f59e0b,#e1306c,#7c3aed);color:#fff}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(37,99,235,.13)}
+.card .ic{font-size:1.7rem}.card h3{margin:6px 0 4px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.note{background:color-mix(in srgb,var(--acc) 16%,var(--card));border-left:5px solid var(--acc);border-radius:12px;padding:14px 16px;margin:0 0 18px;font-size:.95rem}
+.road{display:flex;flex-direction:column;align-items:center;gap:6px}
+.lv{width:100%;max-width:520px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pri);border-radius:14px;padding:14px 18px}
+.lv b{color:var(--pri);font-size:.85rem;letter-spacing:.04em}.lv p{margin:2px 0 0;color:var(--muted)}
+.arr{font-size:1.4rem;color:var(--pri)}
+blockquote{margin:0;background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:20px;padding:30px 22px;font-size:1.25rem;font-weight:700;text-align:center}
+.about{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 20px}
+.av{width:78px;height:78px;border-radius:50%;background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;font-size:1.8rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.about p{color:var(--muted);max-width:560px;margin:8px auto 18px}
+footer{text-align:center;color:var(--muted);padding:40px 18px 30px;font-size:.9rem}
+footer em{display:block;margin-top:4px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.fade.v{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(min-width:720px){#tg{display:none}nav{display:flex!important;flex-direction:row;gap:14px;padding:0}nav a{border:0;padding:0;font-size:.9rem}.bar{gap:16px}header .wrap{display:flex}.grid{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:2.8rem}}
+@media(min-width:720px){header{display:block}.bar{flex-wrap:nowrap}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="logo" href="#beranda">KHADAFI<span>-sukses</span></a>
+<button id="tg" aria-label="Buka menu" aria-expanded="false">☰</button></div>
+<nav id="nav" aria-label="Menu utama">
+<a href="#beranda">Beranda</a><a href="#sekolah">Sukses di Sekolah</a><a href="#uang">Menghasilkan Uang dari HP</a><a href="#skill">Skill yang Wajib Dipelajari</a><a href="#motivasi">Tips &amp; Motivasi</a><a href="#tentang">Tentang Saya</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="beranda"><div class="in">
+<span class="badge">🎓 Untuk pelajar Indonesia</span>
+<h1>Sukses di Masa Sekolah Dimulai dari Sekarang!</h1>
+<p>Belajar, berkembang, dan mulai menghasilkan dari HP dengan cara yang aman dan realistis.</p>
+<div class="btns"><a class="btn p" href="#sekolah">📚 Mulai Belajar</a><a class="btn s" href="#uang">💰 Cara Menghasilkan Uang</a></div>
+</div></section>
+
+<section id="sekolah">
+<h2>📘 Sukses di Masa Sekolah</h2><p class="sub">Kebiasaan kecil yang dilakukan terus-menerus akan membawa hasil besar.</p>
+<div class="grid">
+<div class="card fade"><div class="ic">⏰</div><h3>Atur Waktu</h3><p>Buat jadwal harian: sekolah, belajar, istirahat, dan aktivitas lain. Tulis 3 prioritas utama setiap hari.</p></div>
+<div class="card fade"><div class="ic">💪</div><h3>Jadi Lebih Disiplin</h3><p>Mulai dari hal kecil seperti bangun tepat waktu dan mengerjakan tugas sebelum bermain HP.</p></div>
+<div class="card fade"><div class="ic">🧠</div><h3>Belajar Efektif</h3><p>Belajar 25 menit lalu istirahat 5 menit, buat catatan singkat, dan jelaskan ulang dengan kata-katamu sendiri.</p></div>
+<div class="card fade"><div class="ic">🎯</div><h3>Tentukan Target</h3><p>Buat target yang jelas dan terukur, misalnya “nilai Matematika naik dalam satu semester”.</p></div>
+<div class="card fade"><div class="ic">🔁</div><h3>Pentingnya Konsistensi</h3><p>Sedikit tapi rutin lebih baik daripada banyak tapi sesekali. Hasil datang dari proses yang berulang.</p></div>
+<div class="card fade"><div class="ic">🌱</div><h3>Kebiasaan Positif</h3><p>Tidur cukup, membaca, berolahraga ringan, dan kurangi waktu scroll yang tidak bermanfaat.</p></div>
+<div class="card fade"><div class="ic">🚀</div><h3>Kembangkan Skill Sejak Sekolah</h3><p>Pilih satu skill yang kamu sukai, lalu latih sedikit demi sedikit setiap hari.</p></div>
+</div>
+</section>
+
+<section id="uang">
+<h2>📱 Menghasilkan Uang Modal HP</h2><p class="sub">Beberapa cara yang realistis, aman, dan legal untuk pelajar.</p>
+<div class="note"><b>⚠️ Penting:</b> Menghasilkan uang butuh proses, skill, dan konsistensi. Tidak ada jaminan cepat kaya. Jauhi penipuan, judi online, investasi berisiko, skema piramida, dan cara ilegal. Minta izin orang tua/wali, dan patuhi aturan usia tiap platform.</div>
+<div class="grid">
+<div class="card fade"><div class="ic">🎬</div><h3>Konten YouTube Shorts</h3><p>Buat video pendek yang bermanfaat atau menghibur. Butuh waktu untuk membangun penonton.</p></div>
+<div class="card fade"><div class="ic">✂️</div><h3>Editing Video di HP</h3><p>Pelajari aplikasi edit video, lalu tawarkan jasa edit sederhana untuk konten orang lain.</p></div>
+<div class="card fade"><div class="ic">🎨</div><h3>Desain dengan Aplikasi HP</h3><p>Buat poster, logo sederhana, atau template media sosial sesuai kebutuhan UMKM sekitar.</p></div>
+<div class="card fade"><div class="ic">✍️</div><h3>Tulisan &amp; Konten Digital</h3><p>Menulis caption, artikel, atau materi edukasi. Latihan menulis juga membantu nilai sekolah.</p></div>
+<div class="card fade"><div class="ic">🤝</div><h3>Jual Jasa Sederhana</h3><p>Tawarkan jasa sesuai skill, misalnya desain, ketik dokumen, atau bantu kelola konten.</p></div>
+<div class="card fade"><div class="ic">📣</div><h3>Bangun Akun Media Sosial</h3><p>Fokus pada satu topik dan unggah rutin. Penonton yang setia dibangun lewat kualitas.</p></div>
+<div class="card fade"><div class="ic">🔗</div><h3>Pelajari Affiliate Marketing</h3><p>Pelajari dulu cara kerjanya. Perhatikan aturan platform dan batas usia, serta libatkan orang tua.</p></div>
+</div>
+</section>
+
+<section id="skill">
+<h2>🛠️ Skill yang Wajib Dipelajari</h2><p class="sub">Skill ini berguna untuk sekolah, karier, dan peluang penghasilan.</p>
+<div class="grid">
+<div class="card fade"><div class="ic">🗣️</div><h3>Komunikasi</h3><p>Berbicara dan menulis dengan jelas membuatmu mudah dipercaya orang lain.</p></div>
+<div class="card fade"><div class="ic">💻</div><h3>Literasi Digital</h3><p>Gunakan internet dengan bijak, kenali hoaks, dan jaga keamanan akun serta data pribadi.</p></div>
+<div class="card fade"><div class="ic">🖌️</div><h3>Kreativitas</h3><p>Desain, editing, dan pembuatan konten melatih ide-ide baru.</p></div>
+<div class="card fade"><div class="ic">🗓️</div><h3>Manajemen Waktu</h3><p>Skill dasar agar semua tugas dan impian bisa berjalan seimbang.</p></div>
+<div class="card fade"><div class="ic">💡</div><h3>Berpikir Kritis</h3><p>Biasakan bertanya “apakah ini masuk akal?” sebelum percaya atau ikut-ikutan.</p></div>
+<div class="card fade"><div class="ic">💵</div><h3>Literasi Keuangan</h3><p>Belajar menabung, mencatat pemasukan-pengeluaran, dan membedakan kebutuhan dengan keinginan.</p></div>
+</div>
+</section>
+
+<section id="roadmap">
+<h2>🗺️ Roadmap Pelajar</h2><p class="sub">Langkah demi langkah dari nol sampai mulai menghasilkan.</p>
+<div class="road">
+<div class="lv fade"><b>LEVEL 1 — BELAJAR</b><p>Pelajari skill dasar.</p></div><div class="arr">↓</div>
+<div class="lv fade"><b>LEVEL 2 — LATIHAN</b><p>Praktikkan skill menggunakan HP.</p></div><div class="arr">↓</div>
+<div class="lv fade"><b>LEVEL 3 — BUAT KARYA</b><p>Buat konten atau hasil karya.</p></div><div class="arr">↓</div>
+<div class="lv fade"><b>LEVEL 4 — BANGUN AUDIENS</b><p>Bagikan karya secara konsisten.</p></div><div class="arr">↓</div>
+<div class="lv fade"><b>LEVEL 5 — MONETISASI</b><p>Pelajari cara menghasilkan uang dari skill yang sudah dimiliki.</p></div>
+</div>
+</section>
+
+<section id="motivasi">
+<h2>🔥 Tips &amp; Motivasi</h2><p class="sub">Pengingat saat semangat sedang turun.</p>
+<blockquote class="fade">“Tidak harus langsung hebat. Yang penting mulai, belajar, dan terus berkembang.”</blockquote>
+<div class="grid" style="margin-top:14px">
+<div class="card fade"><div class="ic">1️⃣</div><h3>Mulai dari yang kecil</h3><p>Lima belas menit sehari sudah cukup untuk memulai.</p></div>
+<div class="card fade"><div class="ic">2️⃣</div><h3>Jangan bandingkan dirimu</h3><p>Setiap orang punya waktu dan prosesnya sendiri.</p></div>
+<div class="card fade"><div class="ic">3️⃣</div><h3>Sekolah tetap utama</h3><p>Jadikan kegiatan HP sebagai pendukung, bukan pengganti belajar.</p></div>
+</div>
+</section>
+
+<section id="tentang">
+<h2>👤 Tentang Saya</h2><p class="sub">&nbsp;</p>
+<div class="about fade">
+<div class="av">M</div>
+<h3 style="margin:0">MUAMMAR KHADAFI.S</h3>
+<strong style="color:var(--pri)">Penerbit website KHADAFI-sukses</strong>
+<p>Website ini dibuat untuk berbagi pengetahuan, motivasi, dan tips bagi pelajar yang ingin berkembang serta memanfaatkan HP untuk kegiatan yang produktif.</p>
+<a class="btn ig" href="https://www.instagram.com/amar_khdf1" target="_blank" rel="noopener noreferrer">📸 Instagram Saya</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div>© 2026 KHADAFI-sukses — MUAMMAR KHADAFI.S</div>
+<em>Belajar hari ini, berkembang setiap hari.</em>
+</footer>
+
+<script>
+var tg=document.getElementById('tg'),nav=document.getElementById('nav');
+tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o);tg.textContent=o?'✕':'☰'});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');tg.textContent='☰';tg.setAttribute('aria-expanded','false')}});
+var els=document.querySelectorAll('.fade');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('v')})}
+</script>
+</body>
+</html>
